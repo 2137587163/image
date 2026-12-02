@@ -1,0 +1,81 @@
+{
+  "split_version": "2026-12-02-v1",
+  "status": "new_prospective_split",
+  "seed": 42,
+  "runtime": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "Pillow": "13.0.0"
+  },
+  "images": 607,
+  "unique_pixel_contents": 579,
+  "duplicate_extra_files": 28,
+  "exact_duplicate_groups": 28,
+  "image_groups": 554,
+  "near_duplicate_pair_links": 27,
+  "targets": {
+    "train": 485,
+    "val": 61,
+    "test": 61
+  },
+  "counts": {
+    "train": 485,
+    "test": 61,
+    "val": 61
+  },
+  "percentages": {
+    "train": 79.9011532125206,
+    "test": 10.049423393739703,
+    "val": 10.049423393739703
+  },
+  "unique_only_counts": {
+    "train": 462,
+    "test": 59,
+    "val": 58
+  },
+  "stratum_counts": {
+    "landscape": 8,
+    "square_foreground_Q1": 150,
+    "square_foreground_Q2": 149,
+    "square_foreground_Q3": 150,
+    "square_foreground_Q4": 150
+  },
+  "split_stratum_counts": {
+    "train": {
+      "square_foreground_Q2": 119,
+      "square_foreground_Q1": 120,
+      "square_foreground_Q4": 120,
+      "square_foreground_Q3": 120,
+      "landscape": 6
+    },
+    "val": {
+      "square_foreground_Q2": 15,
+      "square_foreground_Q4": 15,
+      "square_foreground_Q3": 15,
+      "landscape": 1,
+      "square_foreground_Q1": 15
+    },
+    "test": {
+      "square_foreground_Q4": 15,
+      "square_foreground_Q1": 15,
+      "square_foreground_Q3": 15,
+      "square_foreground_Q2": 15,
+      "landscape": 1
+    }
+  },
+  "phash_max_distance": 8,
+  "dhash_max_distance": 12,
+  "minimum_correlation": 0.93,
+  "foreground_area_quartiles": [
+    0.01715087890625,
+    0.038349609375,
+    0.09424926757812499
+  ],
+  "physical_meter_ids_available": false,
+  "checks": {
+    "complete_coverage": true,
+    "no_filename_overlap": true,
+    "no_pixel_duplicate_overlap": true,
+    "no_detected_image_group_overlap": true
+  }
+}

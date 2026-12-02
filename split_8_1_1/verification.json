@@ -1,0 +1,23 @@
+{
+  "reproducible_outputs": [
+    "train.txt",
+    "val.txt",
+    "test.txt",
+    "train_unique.txt",
+    "val_unique.txt",
+    "test_unique.txt",
+    "split_manifest.csv",
+    "image_groups.csv",
+    "pairs_to_keep_together.csv",
+    "split_summary.json"
+  ],
+  "image_count": 607,
+  "counts": {
+    "train": 485,
+    "val": 61,
+    "test": 61
+  },
+  "original_image_hashes_unchanged": true,
+  "deterministic_rerun_identical": true,
+  "complete_disjoint_coverage": true
+}
